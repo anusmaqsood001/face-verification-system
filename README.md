@@ -49,9 +49,3 @@ Once the server is running, you can test the API directly via Swagger UI:
 
 Open your browser and go to: http://127.0.0.1:8000/docs
 
-AND 
-
-You can also access it from POSTMAN
-
-POSTMAN DOCUMENTATION LINK : https://documenter.getpostman.com/view/53298723/2sBXinGqAg
-
